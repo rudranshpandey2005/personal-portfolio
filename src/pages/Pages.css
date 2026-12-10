@@ -366,5 +366,29 @@
   .about-grid,
   .contact-layout {
     grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .work-preview {
+    padding: 18px;
+  }
+
+  .work-preview-title {
+    font-size: clamp(26px, 7vw, 34px);
+  }
+
+  .contact-form {
+    padding: 22px 18px;
+  }
+
+  .contact-submit {
+    width: 100%;
+    text-align: center;
+  }
+
+  .aside-card {
+    padding: 18px;
   }
 }
