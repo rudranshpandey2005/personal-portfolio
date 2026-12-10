@@ -1,0 +1,46 @@
+.page-shell {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 32px 96px;
+}
+
+.page-intro {
+  max-width: 680px;
+  margin-bottom: 56px;
+}
+
+.page-eyebrow {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.page-title {
+  font-family: var(--serif);
+  font-size: clamp(44px, 6vw, 72px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--text-h);
+  margin-bottom: 18px;
+}
+
+.page-title em {
+  font-style: italic;
+}
+
+.page-lead {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+@media (max-width: 768px) {
+  .page-shell {
+    padding: 36px 20px 72px;
+  }
+}
