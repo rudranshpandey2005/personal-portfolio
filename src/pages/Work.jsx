@@ -19,7 +19,7 @@ export default function Work() {
       <Nav />
       <main className="page-shell">
         <header className="page-intro">
-          <p className="page-eyebrow">Content · 01–04</p>
+          <p className="page-eyebrow">Content · 01–05</p>
           <h1 className="page-title">
             Selected <em>work</em> &amp; case studies.
           </h1>

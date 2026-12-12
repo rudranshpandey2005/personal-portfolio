@@ -3,12 +3,13 @@ import Nav from '../components/Nav';
 import { projects } from '../data/projects';
 import './Home.css';
 
-// Position & rotation offsets for the 4 projects along the sweeping arc
+// Position & rotation offsets for the 5 projects along the sweeping arc
 const ribbonTransforms = [
-  { x: -248, y: 48, rotate: -13 },
-  { x: -84, y: -2, rotate: -4 },
-  { x: 84, y: -2, rotate: 4 },
-  { x: 248, y: 48, rotate: 13 },
+  { x: -330, y: 84, rotate: -18 },
+  { x: -165, y: 24, rotate: -9 },
+  { x: 0, y: -6, rotate: 0 },
+  { x: 165, y: 12, rotate: 8 },
+  { x: 330, y: 46, rotate: 15 },
 ];
 
 export default function Home() {
@@ -100,7 +101,7 @@ export default function Home() {
         <section id="explore" className="home-selected">
           <div className="home-selected-header">
             <div>
-              <p className="page-eyebrow">Portfolio &apos;26 · Content 01–04</p>
+              <p className="page-eyebrow">Portfolio &apos;26 · Content 01–05</p>
               <h2 className="home-section-title">
                 Selected projects built for <em>clarity</em> and ease.
               </h2>
