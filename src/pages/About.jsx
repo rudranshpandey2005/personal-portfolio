@@ -61,10 +61,43 @@ export default function About() {
 
             <div className="about-block">
               <p className="aside-label">Education</p>
-              <div className="process-item">
-                <p className="process-step">2023 – PRESENT</p>
-                <h2>Symbiosis International University, Nagpur</h2>
-                <p>Bachelor of Communication Design</p>
+              <div className="education-list">
+                <div className="process-item">
+                  <p className="process-step">2023 – PRESENT</p>
+                  <h2>Symbiosis International University, Nagpur</h2>
+                  <p>Bachelor of Communication Design</p>
+                </div>
+
+                <div className="process-item">
+                  <p className="process-step">GLOBAL IMMERSION PROGRAM</p>
+                  <h2>Symbiosis International University Dubai, UAE</h2>
+                  <p className="edu-subtitle">
+                    Participant in an international academic and cultural
+                    exchange focused on innovation and global business practices
+                  </p>
+                  <ul className="edu-points">
+                    <li>
+                      Explored the intersection of design, innovation, and
+                      global entrepreneurship through visits to leading
+                      organizations and institutions in Dubai.
+                    </li>
+                    <li>
+                      Participated in workshops on sustainability, innovation,
+                      and global trade, highlighting the role of user-centred
+                      design in diverse industries.
+                    </li>
+                    <li>
+                      Engaged in interactive sessions with professionals,
+                      gaining insights into the impact of culture and context on
+                      user experience and design thinking.
+                    </li>
+                    <li>
+                      Took part in cultural excursions, strengthening
+                      adaptability, empathy, and awareness for designing in a
+                      globalized, multicultural environment.
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
 

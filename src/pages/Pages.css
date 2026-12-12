@@ -215,6 +215,27 @@
   margin-top: 8px;
 }
 
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.edu-subtitle {
+  margin-bottom: 10px;
+}
+
+.edu-points {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text);
+}
+
 .exp-company {
   font-weight: 500;
   color: var(--text-h);
