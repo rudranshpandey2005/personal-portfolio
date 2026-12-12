@@ -69,7 +69,9 @@ export default function About() {
                 </div>
 
                 <div className="process-item">
-                  <p className="process-step">GLOBAL IMMERSION PROGRAM</p>
+                  <p className="process-step">
+                    DECEMBER &apos;24 · GLOBAL IMMERSION PROGRAM
+                  </p>
                   <h2>Symbiosis International University Dubai, UAE</h2>
                   <p className="edu-subtitle">
                     Participant in an international academic and cultural

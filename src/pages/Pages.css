@@ -142,17 +142,51 @@
   display: block;
 }
 
+.work-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 10px;
+}
+
 .work-proto-link {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  margin-top: 10px;
   font-size: 13px;
   font-weight: 500;
   color: var(--accent);
   text-decoration: none;
   border-bottom: 1px solid transparent;
   transition: border-color 0.2s ease;
+}
+
+.case-study-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.case-study-intro {
+  margin-bottom: 36px;
+}
+
+.case-study-sheet {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.case-study-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
 }
 
 .work-proto-link:hover {

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import Nav from '../components/Nav';
 import { projects } from '../data/projects';
 import './Pages.css';
@@ -119,16 +120,26 @@ export default function Work() {
                   {project.category} · {project.year}
                 </p>
                 <p className="work-card-summary">{project.summary}</p>
-                {project.protoUrl && (
-                  <a
-                    href={project.protoUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="work-proto-link"
-                  >
-                    Open Figma prototype ↗
-                  </a>
-                )}
+                <div className="work-card-actions">
+                  {project.caseStudyImage && (
+                    <Link
+                      to={`/work/${project.id}`}
+                      className="work-proto-link"
+                    >
+                      Read case study →
+                    </Link>
+                  )}
+                  {project.protoUrl && (
+                    <a
+                      href={project.protoUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="work-proto-link"
+                    >
+                      Open Figma prototype ↗
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           ))}

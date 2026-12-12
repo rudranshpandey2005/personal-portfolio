@@ -1,4 +1,5 @@
 import jiosphereCover from '../assets/jiosphere-cover.png';
+import jiosphereCaseStudy from '../assets/jiosphere-case-study.png';
 import inturnCover from '../assets/inturn-cover.png';
 import altruCover from '../assets/altru-cover.png';
 import incomeTaxCover from '../assets/income-tax-cover.png';
@@ -16,6 +17,7 @@ export const projects = [
     protoUrl:
       'https://www.figma.com/proto/ZXTEPtxp4tQC6Jibs08a9C/Case-studies?node-id=9-5242&t=NoKVAvj9youOpgoz-1',
     coverImage: jiosphereCover,
+    caseStudyImage: jiosphereCaseStudy,
     coverFit: 'contain',
     bg: '#45B6A4',
     fg: '#141413',
