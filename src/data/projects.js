@@ -1,6 +1,5 @@
 import jiosphereCover from '../assets/jiosphere-cover.png';
 import jiosphereCaseStudy from '../assets/jiosphere-case-study.png';
-import inturnCover from '../assets/inturn-cover.png';
 import altruCover from '../assets/altru-cover.png';
 import incomeTaxCover from '../assets/income-tax-cover.png';
 import bhojanCover from '../assets/bhojan-cover.png';
@@ -25,25 +24,8 @@ export const projects = [
     tag: 'WEB & DASHBOARD',
   },
   {
-    id: 'inturn',
-    number: '02',
-    title: 'Inturn',
-    category: 'Mobile App UI/UX',
-    year: '2026',
-    summary:
-      'A platform for discovering personalized internships and career opportunities.',
-    protoUrl:
-      'https://www.figma.com/proto/ZXTEPtxp4tQC6Jibs08a9C/Case-studies?node-id=1-2&t=NoKVAvj9youOpgoz-1',
-    coverImage: inturnCover,
-    coverFit: 'contain',
-    bg: '#182B4B',
-    fg: '#ffffff',
-    accent: '#93c5fd',
-    tag: 'MOBILE APP',
-  },
-  {
     id: 'altru',
-    number: '03',
+    number: '02',
     title: 'Altru',
     category: 'On-Demand App UI/UX',
     year: '2025',
@@ -59,7 +41,7 @@ export const projects = [
   },
   {
     id: 'income-tax-redesign',
-    number: '04',
+    number: '03',
     title: 'Income Tax Refund Website Redesign',
     category: 'Civic Design · AI-Assisted UX',
     year: '2026',
@@ -76,7 +58,7 @@ export const projects = [
   },
   {
     id: 'bhojan',
-    number: '05',
+    number: '04',
     title: 'Bhojan',
     category: 'Social Impact App UI/UX',
     year: '2025',
