@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import Nav from '../components/Nav';
 import { projects } from '../data/projects';
 import './Pages.css';
@@ -47,44 +46,13 @@ export default function Work() {
         <section className="work-grid">
           {filtered.map((project) => (
             <article key={project.id} className="work-card">
-              {project.protoUrl ? (
-                <a
-                  href={project.protoUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="work-preview-link"
-                  aria-label={`Open ${project.title} Figma prototype`}
-                >
-                  <div
-                    className={
-                      project.coverImage
-                        ? 'work-preview has-cover'
-                        : 'work-preview'
-                    }
-                    style={{ backgroundColor: project.bg, color: project.fg }}
-                  >
-                    {project.coverImage && (
-                      <img
-                        src={project.coverImage}
-                        alt={project.title}
-                        className={`work-preview-img fit-${project.coverFit || 'cover'}`}
-                      />
-                    )}
-                    <div className="work-preview-top">
-                      <span
-                        className="work-preview-tag"
-                        style={{ backgroundColor: project.accent }}
-                      >
-                        {project.tag}
-                      </span>
-                      <span className="work-preview-num">{project.number}</span>
-                    </div>
-                    {!project.coverImage && (
-                      <div className="work-preview-title">{project.title}</div>
-                    )}
-                  </div>
-                </a>
-              ) : (
+              <a
+                href={project.caseStudyUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="work-preview-link"
+                aria-label={`Open ${project.title} case study`}
+              >
                 <div
                   className={
                     project.coverImage
@@ -113,7 +81,7 @@ export default function Work() {
                     <div className="work-preview-title">{project.title}</div>
                   )}
                 </div>
-              )}
+              </a>
               <div className="work-card-body">
                 <h2>{project.title}</h2>
                 <p className="work-card-category">
@@ -121,22 +89,22 @@ export default function Work() {
                 </p>
                 <p className="work-card-summary">{project.summary}</p>
                 <div className="work-card-actions">
-                  <Link
-                    to={`/work/${project.id}`}
+                  <a
+                    href={project.caseStudyUrl}
+                    target="_blank"
+                    rel="noreferrer"
                     className="work-action-btn primary"
                   >
-                    Open case study →
-                  </Link>
-                  {project.protoUrl && (
-                    <a
-                      href={project.protoUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="work-action-btn"
-                    >
-                      View prototype ↗
-                    </a>
-                  )}
+                    Open case study ↗
+                  </a>
+                  <a
+                    href={project.protoUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="work-action-btn"
+                  >
+                    View prototype ↗
+                  </a>
                 </div>
               </div>
             </article>

@@ -114,8 +114,10 @@ export default function Home() {
           <div className="home-work-grid">
             {projects.map((project) => (
               <article key={project.id} className="home-work-card">
-                <Link
-                  to={`/work/${project.id}`}
+                <a
+                  href={project.caseStudyUrl}
+                  target="_blank"
+                  rel="noreferrer"
                   className={
                     project.coverImage
                       ? 'home-work-thumb has-cover'
@@ -147,7 +149,7 @@ export default function Home() {
                       {project.title}
                     </span>
                   )}
-                </Link>
+                </a>
                 <div className="home-work-meta">
                   <div className="home-work-row">
                     <h3>{project.title}</h3>
@@ -155,22 +157,22 @@ export default function Home() {
                   </div>
                   <p>{project.summary}</p>
                   <div className="work-card-actions">
-                    <Link
-                      to={`/work/${project.id}`}
+                    <a
+                      href={project.caseStudyUrl}
+                      target="_blank"
+                      rel="noreferrer"
                       className="work-action-btn primary"
                     >
-                      Open case study →
-                    </Link>
-                    {project.protoUrl && (
-                      <a
-                        href={project.protoUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="work-action-btn"
-                      >
-                        View prototype ↗
-                      </a>
-                    )}
+                      Open case study ↗
+                    </a>
+                    <a
+                      href={project.protoUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="work-action-btn"
+                    >
+                      View prototype ↗
+                    </a>
                   </div>
                 </div>
               </article>

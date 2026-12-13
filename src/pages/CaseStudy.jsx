@@ -196,17 +196,28 @@ export default function CaseStudy() {
             <Link to="/work" className="text-link">
               ← Back to Work
             </Link>
-            {project.protoUrl && (
-              <a
-                href={project.protoUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="nav-cta"
-              >
-                <span>View prototype</span>
-                <span aria-hidden="true">↗</span>
-              </a>
-            )}
+            <div className="work-card-actions">
+              {project.caseStudyUrl && (
+                <a
+                  href={project.caseStudyUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="work-action-btn primary"
+                >
+                  Open case study ↗
+                </a>
+              )}
+              {project.protoUrl && (
+                <a
+                  href={project.protoUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="work-action-btn"
+                >
+                  View prototype ↗
+                </a>
+              )}
+            </div>
           </div>
 
           <section
@@ -259,17 +270,28 @@ export default function CaseStudy() {
           <Link to="/work" className="text-link">
             ← Back to Work
           </Link>
-          {project.protoUrl && (
-            <a
-              href={project.protoUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="nav-cta"
-            >
-              <span>Open Figma prototype</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          )}
+          <div className="work-card-actions">
+            {project.caseStudyUrl && (
+              <a
+                href={project.caseStudyUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="work-action-btn primary"
+              >
+                Open case study ↗
+              </a>
+            )}
+            {project.protoUrl && (
+              <a
+                href={project.protoUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="work-action-btn"
+              >
+                View prototype ↗
+              </a>
+            )}
+          </div>
         </div>
 
         {/* Cover */}
