@@ -111,12 +111,12 @@ export default function Contact() {
             <div className="aside-card">
               <p className="aside-label">LinkedIn</p>
               <a
-                href="https://www.linkedin.com/in/rudranshpandey"
+                href="https://www.linkedin.com/in/-rudranshpandey-"
                 target="_blank"
                 rel="noreferrer"
                 className="aside-value"
               >
-                linkedin.com/in/rudranshpandey ↗
+                linkedin.com/in/-rudranshpandey- ↗
               </a>
             </div>
           </aside>
