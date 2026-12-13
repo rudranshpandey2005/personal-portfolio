@@ -115,12 +115,140 @@ const colorTokens = [
   },
 ];
 
+const projectHighlights = {
+  inturn: {
+    eyebrow: 'CASE STUDY · 02 · INTERNSHIP DISCOVERY APP',
+    subtitle:
+      'Centralizing internships, competitions, scholarships, and career opportunities into one student-focused platform.',
+    points: [
+      {
+        title: 'Centralized internship discovery',
+        body: 'Designed Inturn to bring internships, competitions, scholarships, and career opportunities into one platform, reducing the need to search across multiple websites and platforms.',
+      },
+      {
+        title: 'Personalized & user-focused experience',
+        body: 'Built around students’ needs using onboarding, profile preferences, opportunity cards, and tailored recommendations so users can explore, save, and act with minimal effort.',
+      },
+    ],
+  },
+  altru: {
+    eyebrow: 'CASE STUDY · 03 · ON-DEMAND SERVICE APP',
+    subtitle:
+      'Making everyday services easier to discover, compare, and book through a streamlined mobile-first experience.',
+    points: [
+      {
+        title: 'Research-driven service experience',
+        body: 'Structured around stakeholder research, comparative analysis, and user personas to address real user needs, pain points, and expectations.',
+      },
+      {
+        title: 'Simple booking journey',
+        body: 'Created a clear flow from discovering a service → selecting an option → viewing details → confirming the request with consistent UI components and feedback at every stage.',
+      },
+    ],
+  },
+  'income-tax-redesign': {
+    eyebrow: 'CASE STUDY · 04 · CIVIC DESIGN & AI-ASSISTED UX',
+    subtitle:
+      'A little less tax anxiety. A lot more clarity. Redesigning India’s Income Tax Portal into a 7-step guided filing journey.',
+    points: [
+      {
+        title: 'From a wall of fields to one clear next step',
+        body: 'Replaces dense single-page forms with a visible, saveable 7-step flow (Personal Info, Income, Deductions & Regime, Tax Summary, Tax Paid, Refund Summary, Review & Submit).',
+      },
+      {
+        title: 'AI that helps, not AI that takes over',
+        body: 'Integrates Tax Sahayak for plain-language explanations, Form 16/AIS source transparency, side-by-side Old vs. New regime comparison, and pre-submit checks.',
+      },
+    ],
+  },
+  bhojan: {
+    eyebrow: 'CASE STUDY · 05 · SOCIAL IMPACT APP',
+    subtitle:
+      'Turning food surplus into someone’s next meal by connecting donors, volunteers, and nearby organizations.',
+    points: [
+      {
+        title: 'Effortless surplus listing',
+        body: 'Streamlines listing extra meals and fresh produce with clear portion counts, pickup status, and volunteer assignment tracking.',
+      },
+      {
+        title: 'Transparent giving journey',
+        body: 'Gives donors visibility into active donations, completed deliveries, and their ongoing impact in reducing food waste.',
+      },
+    ],
+  },
+};
+
 export default function CaseStudy() {
   const { id } = useParams();
-  const project = projects.find((p) => p.id === id && p.caseStudyImage);
+  const project = projects.find((p) => p.id === id);
 
   if (!project) {
     return <Navigate to="/work" replace />;
+  }
+
+  if (project.id !== 'jiosphere') {
+    const details = projectHighlights[project.id];
+    return (
+      <>
+        <Nav />
+        <main className="page-shell cs-page">
+          <div className="case-study-topbar">
+            <Link to="/work" className="text-link">
+              ← Back to Work
+            </Link>
+            {project.protoUrl && (
+              <a
+                href={project.protoUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="nav-cta"
+              >
+                <span>View prototype</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            )}
+          </div>
+
+          <section
+            className="cs-hero"
+            style={{ backgroundColor: project.bg, color: project.fg }}
+          >
+            <p className="cs-eyebrow">
+              {details?.eyebrow || `CASE STUDY · ${project.number}`}
+            </p>
+            <h1 className="cs-hero-title" style={{ color: project.fg }}>
+              {project.title}
+            </h1>
+            <p
+              className="cs-hero-lead"
+              style={{ color: project.fg, opacity: 0.88 }}
+            >
+              {details?.subtitle || project.summary}
+            </p>
+            {project.coverImage && (
+              <div className="cs-hero-mockup">
+                <img src={project.coverImage} alt={project.title} />
+              </div>
+            )}
+          </section>
+
+          {details && (
+            <section className="cs-section">
+              <p className="cs-chapter">PROJECT OVERVIEW</p>
+              <h2 className="cs-heading">Key highlights</h2>
+              <div className="cs-two-col">
+                {details.points.map((pt) => (
+                  <div key={pt.title} className="cs-card">
+                    <h3>{pt.title}</h3>
+                    <p>{pt.body}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+        </main>
+      </>
+    );
   }
 
   return (

@@ -121,22 +121,20 @@ export default function Work() {
                 </p>
                 <p className="work-card-summary">{project.summary}</p>
                 <div className="work-card-actions">
-                  {project.caseStudyImage && (
-                    <Link
-                      to={`/work/${project.id}`}
-                      className="work-proto-link"
-                    >
-                      Read case study →
-                    </Link>
-                  )}
+                  <Link
+                    to={`/work/${project.id}`}
+                    className="work-action-btn primary"
+                  >
+                    Open case study →
+                  </Link>
                   {project.protoUrl && (
                     <a
                       href={project.protoUrl}
                       target="_blank"
                       rel="noreferrer"
-                      className="work-proto-link"
+                      className="work-action-btn"
                     >
-                      Open Figma prototype ↗
+                      View prototype ↗
                     </a>
                   )}
                 </div>

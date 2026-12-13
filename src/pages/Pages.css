@@ -145,20 +145,40 @@
 .work-card-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 18px;
-  margin-top: 10px;
+  gap: 10px;
+  margin-top: 12px;
 }
 
-.work-proto-link {
+.work-action-btn {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
+  padding: 8px 15px;
+  border-radius: 9999px;
   font-size: 13px;
   font-weight: 500;
-  color: var(--accent);
   text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s ease;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-h);
+  transition: border-color 0.2s ease, background-color 0.2s ease,
+    color 0.2s ease, transform 0.2s ease;
+}
+
+.work-action-btn:hover {
+  border-color: var(--text-h);
+  transform: translateY(-1px);
+}
+
+.work-action-btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.work-action-btn.primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
 }
 
 .case-study-topbar {

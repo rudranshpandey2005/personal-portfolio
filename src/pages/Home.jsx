@@ -113,14 +113,9 @@ export default function Home() {
 
           <div className="home-work-grid">
             {projects.map((project) => (
-              <a
-                key={project.id}
-                href={project.protoUrl || '/work'}
-                target={project.protoUrl ? '_blank' : undefined}
-                rel={project.protoUrl ? 'noreferrer' : undefined}
-                className="home-work-card"
-              >
-                <div
+              <article key={project.id} className="home-work-card">
+                <Link
+                  to={`/work/${project.id}`}
                   className={
                     project.coverImage
                       ? 'home-work-thumb has-cover'
@@ -152,17 +147,33 @@ export default function Home() {
                       {project.title}
                     </span>
                   )}
-                </div>
+                </Link>
                 <div className="home-work-meta">
                   <div className="home-work-row">
                     <h3>{project.title}</h3>
-                    <span>
-                      {project.protoUrl ? 'View prototype ↗' : project.category}
-                    </span>
+                    <span>{project.category}</span>
                   </div>
                   <p>{project.summary}</p>
+                  <div className="work-card-actions">
+                    <Link
+                      to={`/work/${project.id}`}
+                      className="work-action-btn primary"
+                    >
+                      Open case study →
+                    </Link>
+                    {project.protoUrl && (
+                      <a
+                        href={project.protoUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="work-action-btn"
+                      >
+                        View prototype ↗
+                      </a>
+                    )}
+                  </div>
                 </div>
-              </a>
+              </article>
             ))}
           </div>
         </section>
